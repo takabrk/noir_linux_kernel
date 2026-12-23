@@ -1,7 +1,7 @@
 Custom linux kernel "Noir Linux kernel" Build Script
 Web site URL : https://note.com/vsrx
 Created by takamitsu_h
-November 11,2026
+December 23,2026
 
 このカスタムカーネルは、Ubuntu向けです。
 
